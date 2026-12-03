@@ -17,7 +17,7 @@
 
 完整报告（含 trigram 计算器、GIN/GiST 建索引动画、向量度量演示、过滤召回动画）已归档：
 
-<a href="../reports/pg-similarity/" target="_blank">打开《PostgreSQL 相似度检索全景》</a>
+<a href="../../reports/pg-similarity/" target="_blank">打开《PostgreSQL 相似度检索全景》</a>
 
 ## 可复用的部分
 

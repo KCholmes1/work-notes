@@ -2,8 +2,8 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: '工作笔记',
-  description: '工作记录、技术笔记与可视化报告归档',
+  title: '工作与学习',
+  description: '工作记录、学习笔记与可视化报告归档',
   cleanUrls: true,
   lastUpdated: true,
   base: process.env.VITEPRESS_BASE || '/',
@@ -12,25 +12,34 @@ export default defineConfig({
   },
   themeConfig: {
     nav: [
-      { text: '笔记', link: '/notes/' },
-      { text: '报告', link: '/reports/' },
+      { text: '工作记录', link: '/work/' },
+      { text: '学习笔记', link: '/study/' },
       { text: '私有区', link: '/private/' }
     ],
     sidebar: {
-      '/notes/': [
+      '/work/': [
         {
-          text: '笔记',
+          text: '工作记录',
           items: [
-            { text: '全部笔记', link: '/notes/' },
-            { text: 'pg_trgm 与 pgvector 相似度检索', link: '/notes/2026-12-03-pg-similarity-report' },
-            { text: 'agent 产出可视化报告的流程', link: '/notes/2026-12-02-agent-workflow' }
+            { text: '总览', link: '/work/' },
+            { text: 'agent 产出可视化报告的流程', link: '/work/2026-12-02-agent-workflow' },
+            { text: '报告归档', link: '/work/reports' }
           ]
         }
       ],
-      '/reports/': [
+      '/study/': [
         {
-          text: '报告归档',
-          items: [{ text: '总览', link: '/reports/' }]
+          text: '学习笔记',
+          items: [
+            { text: '总览', link: '/study/' },
+            {
+              text: 'PostgreSQL',
+              collapsed: false,
+              items: [
+                { text: 'pg_trgm 与 pgvector 相似度检索', link: '/study/postgresql/2026-12-03-pg-similarity' }
+              ]
+            }
+          ]
         }
       ],
       '/private/': [
