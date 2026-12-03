@@ -6,3 +6,4 @@
 
 - [2026-12-03 · pg_trgm 与 pgvector 相似度检索](/notes/2026-12-03-pg-similarity-report)
 - [2026-12-02 · 用 agent 产出可视化报告的流程](/notes/2026-12-02-agent-workflow)
+- 测试一行，稍后删掉
