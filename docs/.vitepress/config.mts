@@ -15,6 +15,7 @@ export default defineConfig({
     nav: [
       { text: '工作记录', link: '/work/' },
       { text: '学习笔记', link: '/study/' },
+      { text: '上传', link: '/upload' },
       { text: '私有区', link: '/private/' }
     ],
     sidebar: generateSidebar({
@@ -28,6 +29,7 @@ export default defineConfig({
       collapsed: true,
       collapseDepth: 1,
       sortMenusByName: true,
+      sortMenusOrderByDescending: true,
       hyphenToSpace: true
     }),
     search: {

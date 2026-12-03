@@ -27,3 +27,44 @@
     overflow-x: auto;
   }
 }
+
+/* 上传入口卡片 */
+.upload-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 18px 0 8px;
+}
+
+.upload-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg-soft);
+  text-decoration: none !important;
+  transition: border-color .2s, transform .2s;
+}
+
+.upload-card:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-1px);
+}
+
+.upload-card b {
+  color: var(--vp-c-text-1);
+  font-size: 15px;
+}
+
+.upload-card span {
+  color: var(--vp-c-text-2);
+  font-size: 12.5px;
+}
+
+@media (max-width: 640px) {
+  .upload-grid {
+    grid-template-columns: 1fr;
+  }
+}
