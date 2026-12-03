@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { generateSidebar } from 'vitepress-sidebar'
 
 export default defineConfig({
   lang: 'zh-CN',
@@ -16,39 +17,19 @@ export default defineConfig({
       { text: '学习笔记', link: '/study/' },
       { text: '私有区', link: '/private/' }
     ],
-    sidebar: {
-      '/work/': [
-        {
-          text: '工作记录',
-          items: [
-            { text: '总览', link: '/work/' },
-            { text: 'agent 产出可视化报告的流程', link: '/work/2026-12-02-agent-workflow' },
-            { text: '报告归档', link: '/work/reports' }
-          ]
-        }
-      ],
-      '/study/': [
-        {
-          text: '学习笔记',
-          items: [
-            { text: '总览', link: '/study/' },
-            {
-              text: 'PostgreSQL',
-              collapsed: false,
-              items: [
-                { text: 'pg_trgm 与 pgvector 相似度检索', link: '/study/postgresql/2026-12-03-pg-similarity' }
-              ]
-            }
-          ]
-        }
-      ],
-      '/private/': [
-        {
-          text: '私有区',
-          items: [{ text: '说明', link: '/private/' }]
-        }
-      ]
-    },
+    sidebar: generateSidebar({
+      documentRootPath: '/docs',
+      useTitleFromFileHeading: true,
+      useTitleFromFrontmatter: true,
+      useFolderTitleFromIndexFile: true,
+      useFolderLinkFromIndexFile: true,
+      includeRootIndexFile: false,
+      includeFolderIndexFile: false,
+      collapsed: true,
+      collapseDepth: 1,
+      sortMenusByName: true,
+      hyphenToSpace: true
+    }),
     search: {
       provider: 'local'
     },
